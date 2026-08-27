@@ -1,4 +1,6 @@
 google-genai
 python-dotenv
 pydantic
+pandas
+matplotlib
 streamlit
